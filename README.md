@@ -214,6 +214,7 @@ Distributions and vendors who natively support OpenTelemetry in their commercial
 - [Promscale](https://www.timescale.com/promscale/) - Observability powered by SQL.
 - [Sentry Software](https://www.sentrysoftware.com/products/hardware-sentry-opentelemetry-collector.html) - Monitor the processors, disks, controllers, network adapters, temperature sensors, etc.
 - [Splunk](https://www.splunk.com/en_us/blog/conf-splunklive/announcing-native-opentelemetry-support-in-splunk-apm.html) - The Unified Security and Observability Platform.
+- [Squasher](https://docs.squasher.ai/integrations/opentelemetry) - AI-native observability platform for errors, logs, and OTLP traces and metrics, with AI root-cause analysis on every plan.
 - [Sumo Logic](https://help.sumologic.com/Traces/Getting_Started_with_Transaction_Tracing) - Making the world’s apps reliable and secure. Cloud-native SaaS analytics.
 - [Uptrace](https://uptrace.dev/) - All-in-one tool to optimize performance and monitor errors & logs.
 
