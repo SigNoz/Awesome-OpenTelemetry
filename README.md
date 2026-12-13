@@ -198,6 +198,7 @@ Distributions and vendors who natively support OpenTelemetry in their commercial
 - [Aspecto](https://www.aspecto.io/) - Troubleshoot performance bottlenecks and errors within your microservices.
 - [AWS](https://aws-otel.github.io/) - A secure, production-ready, AWS-supported distribution of the OpenTelemetry project.
 - [Azure Monitor](https://docs.microsoft.com/azure/azure-monitor/app/opentelemetry-overview)
+- [ctxflow.sh](https://ctxflow.sh/) - Context observability for AI agents and RAG pipelines over OTLP, with OpenTelemetry SDKs for Python, Node.js and PHP that record the documents, versions and chunks each agent retrieved.
 - [Datadog](https://docs.datadoghq.com/tracing/setup_overview/open_standards) - Modern monitoring & security.
 - [Dynatrace](https://www.dynatrace.com/support/help/how-to-use-dynatrace/transactions-and-services/service-monitoring-settings/opentelemetry/) - Digitally transform faster, smarter, and easier.
 - [Elastic](https://www.elastic.co/guide/en/apm/get-started/current/open-telemetry-elastic.html) - Search. Solve. Succeed.
