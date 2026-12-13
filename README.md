@@ -301,6 +301,7 @@ Distributions and vendors who natively support OpenTelemetry in their commercial
 - [KubeStellar Console](https://console.kubestellar.io) - Open source AI-powered multi-cluster Kubernetes dashboard with Prometheus/OpenTelemetry metrics observability and AI-guided operations. CNCF Sandbox project.
 - [Trace Test](https://github.com/kubeshop/tracetest) - End-to-end Tests Powered by  Your OpenTelemetry Traces.
 - [ModalTrace](https://github.com/arnabdeypolimi/video_ai_telemetry) - OpenTelemetry-based observability SDK for real-time AI video pipelines — frame-level metrics, GPU monitoring per pipeline stage, and A/V sync drift tracking.
+- [OTLP Trace Viewer](https://otlpview.pages.dev/) - Open-source client-side browser waterfall visualizer for binary OTLP Protobuf (`.pb`), Collector `fileexporter` NDJSON, Gzip, and Jaeger JSON trace files ([GitHub](https://github.com/llzclm1/otlp-trace-viewer)).
 - [Vector](https://github.com/vectordotdev/vector) - A lightweight, ultra-fast tool for building observability pipelines by Datadog.
 
 ## Books 📚
