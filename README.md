@@ -189,6 +189,7 @@ The [OpenTelemetry Registry](https://opentelemetry.io/registry/) allows you to s
 - [Loki](https://github.com/grafana/loki) - Like Prometheus, but for logs.
 - [Tempo](https://github.com/grafana/tempo) - Grafana Tempo is a high volume, minimal dependency distributed tracing backend.
 - [mimir](https://github.com/grafana/mimir) - the most scalable Prometheus backend.
+- [otel-scrub](https://github.com/vovanmix-oss/otel-scrub) - Zero-dependency Python OpenTelemetry SpanProcessor and LogRecordProcessor that redacts PII and secrets before export.
 
 
 ### Opentelemetry Vendors 
